@@ -24,7 +24,7 @@ jobs:
     steps:
       # Doc: https://github.com/marketplace/actions/checkout
       - name: Checkout ${{ github.repository }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         if: github.repository != env.SOURCE_REPOSITORY
         #with:
         #  token: ${{ secrets.REPO_SYNC_PAT }}
